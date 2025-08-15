@@ -1,0 +1,4 @@
+price        0
+sqft         0
+bedrooms     0
+bathrooms    0
